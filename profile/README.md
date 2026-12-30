@@ -8,10 +8,12 @@ Declarative browser automation desktop framework & plugin ecosystem inspired by 
 
 | Repository | Description |
 | --- | --- |
-| [BrowserAutoAssistant](https://github.com/BrowserAutoAssistant/BrowserAutoAssistant) | Core framework monorepo (`sdk`, `core`, `cli`, `desktop`) / 框架主仓库 |
+| [BrowserAutoAssistant](https://github.com/BrowserAutoAssistant/BrowserAutoAssistant) | Core framework monorepo (`sdk`, `core`, `cli`, `desktop`) & GitHub Releases / 框架主仓库与发布 |
 | [baa-plugin-template](https://github.com/BrowserAutoAssistant/baa-plugin-template) | Official template repository for standalone BAA apps & plugins / 官方独立项目模板 |
 
-## npm Packages / 官方 npm 包
+## Packages (GitHub Releases) / 框架包（GitHub Releases 分发）
+
+All framework packages are published as `.tgz` tarballs on [GitHub Releases](https://github.com/BrowserAutoAssistant/BrowserAutoAssistant/releases) (no npm registry required):
 
 | Package | Purpose |
 | --- | --- |
@@ -23,4 +25,5 @@ Declarative browser automation desktop framework & plugin ecosystem inspired by 
 ## Quick Links / 快速入口
 
 - **Start a New Project**: [Use `baa-plugin-template`](https://github.com/BrowserAutoAssistant/baa-plugin-template)
+- **Releases & Package Tarballs**: [GitHub Releases](https://github.com/BrowserAutoAssistant/BrowserAutoAssistant/releases)
 - **Plugin Authoring Guide**: [English](https://github.com/BrowserAutoAssistant/BrowserAutoAssistant/blob/master/docs/plugin-contract.md) | [简体中文](https://github.com/BrowserAutoAssistant/BrowserAutoAssistant/blob/master/docs/plugin-contract.zh-CN.md)
